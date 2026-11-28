@@ -4,6 +4,20 @@
 
 Independent skills for research and software engineering, with a local Python API, a JSON CLI and a Squiggle runtime for decisions under uncertainty.
 
+## Is a 15-minute inspection worth doing?
+
+In the synthetic example, you can leave a design as it is, apply a preventive fix, or inspect it first. Inspecting takes 15 minutes. The preferred action becomes prevention after a positive result and leaving the design as it is after a negative result. The inspection is worth 1.60 hours before costs and 1.35 hours after costs. [Inputs and assumptions](examples/defect.json).
+
+For authorized evaluation, install the locked dependencies with Python 3.12+ and Node.js 22+.
+
+```sh
+uv sync --locked
+npm ci --ignore-scripts --prefix skills/bayesian-fermi-estimation
+uv run agent-decision-tools run decide examples/defect.json
+```
+
+The [repository license](LICENSE) requires written permission to use, copy, modify, or redistribute the tools. Adapted material carries its own [notices](notices/).
+
 ## Choose a skill by need
 
 Each skill can be used on its own. Its description tells the agent when to activate it. A straightforward task can use none. Supporting notes and calculators are there for a specific question that warrants them.
@@ -28,18 +42,6 @@ python3 scripts/link_skills.py --project /path/to/project --host both compare-ri
 Use `--host codex` or `--host claude` for a single host. Use `--user` in place of `--project /path/to/project` to make the selection available across projects. Pass `--all` in place of the names to expose the whole collection. The links point to this checkout, so edits here apply to the linked skills. If a destination already contains a different installation, the command identifies the conflict before creating links. Choose a project-scoped installation or review the existing copy.
 
 The prose skills need only the files in their own directories. The debugging and handoff helpers run on demand with Python 3.12+. The [optional checkpoint hook](skills/record-for-resumption/references/compaction.md) requires separate registration in the project that wants it. For the calculation skills, prepare the runtimes below.
-
-## Run a decision
-
-From this checkout, install the locked dependencies with Python 3.12+ and Node.js 22+.
-
-```sh
-uv sync --locked
-npm ci --ignore-scripts --prefix skills/bayesian-fermi-estimation
-uv run agent-decision-tools run decide examples/defect.json
-```
-
-The example inspection costs 0.25 hours. It changes the preferred action to prevention after a positive result and leaves the design alone after a negative result. Its expected value is 1.60 hours gross and 1.35 hours net. All example data are synthetic.
 
 ## Choose a calculation
 
