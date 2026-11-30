@@ -9,7 +9,7 @@ description: Use when someone asks what caused a change, how much a rollout help
 
 **Find out how decisions were actually made.** Trace a unit from eligibility through assignment, overrides, receipt and outcome. Read the allocation rule, its effective date and the inputs available at the time. If a report conflicts with the ledger, reconcile them. Mark variables that first exist after assignment. Ask which unrecorded information a decision-maker could see, which units share exposure, and whether the alternative action ever occurred in comparable circumstances.
 
-**Pick a design from that evidence.** Open the relevant guide when the corresponding fact appears.
+**Pick a design from that evidence.** Open the matching guide for the comparison, its assumptions and a Python or R implementation where useful.
 
 | What the records reveal | What to investigate |
 |---|---|
