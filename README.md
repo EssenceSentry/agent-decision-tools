@@ -25,6 +25,7 @@ Each skill can be used on its own. Its description tells the agent when to activ
 | When this matters | Available skills |
 |---|---|
 | Start a software change or research investigation by defining what will count as success | [Define success before coding or research](skills/define-success-before-coding-or-research/SKILL.md) |
+| Determine what caused a change or how an intervention would affect outcomes | [Investigate cause and effect](skills/investigate-cause-and-effect/SKILL.md) |
 | A decision is unclear or will bind other people | [Clarify the problem](skills/frame-the-problem/SKILL.md) when interpretations change the deliverable. [Record a decision](skills/record-a-decision/SKILL.md) when others need its owner, accepted trade-off and reopening condition. |
 | The answer may already exist, or a different mechanism could help | [Find prior evidence or code](skills/gather-what-is-known/SKILL.md). [Transfer a mechanism](skills/transfer-a-mechanism/SKILL.md) when an analogy makes a testable prediction. |
 | Credible explanations disagree or more evidence is expensive | [Compare rivals](skills/compare-rival-approaches/SKILL.md) at the outputs that matter. [Design an evidence check](skills/design-an-evidence-check/SKILL.md) when its possible results lead to different actions. |
